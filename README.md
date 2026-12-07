@@ -14,4 +14,6 @@
 
 **Стек:** Python · FastAPI · TypeScript · Next.js · Supabase · SQLite/PostgreSQL · LLM API (OpenAI, OpenRouter, Groq) · Telegram Bots & Mini Apps · GitHub Actions · Linux/nginx
 
+**ИИ в разработке:** работаю в связке с ИИ-агентами — Claude Code, OpenAI Codex и другими: от прототипа до продакшена, свои скилы, сабагенты и MCP, ИИ-ревью кода и аудит безопасности.
+
 **Сейчас интересно:** ИИ-агенты, голосовые интерфейсы, локальные модели (распознавание речи и перевод на своём сервере).
